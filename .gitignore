@@ -1,0 +1,20 @@
+# Gradle & Kotlin build outputs / ビルド生成物
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Local SDK & IDE files / ローカル環境・IDE設定
+local.properties
+*.iml
+.idea/
+.vscode/
+.DS_Store
+
+# Signed / unsigned binary deliverables & keystores / APKバイナリ・署名鍵
+dist/
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore

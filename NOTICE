@@ -1,0 +1,63 @@
+BookCut Studio — Open-Source Desktop NLE for Android & Googlebook
+Copyright 2026 BookCut Studio Contributors
+
+Licensed under the Apache License, Version 2.0 (the "License").
+
+================================================================================
+Third-Party Open-Source Software Notices / サードパーティ OSS 帰属表示
+================================================================================
+
+1. Android Open Source Project (AndroidX Core, Lifecycle, Activity, DocumentFile,
+   ExifInterface, Jetpack Compose, Material3, AndroidX Media3)
+   Copyright (C) The Android Open Source Project
+   Licensed under the Apache License, Version 2.0.
+
+2. Kotlin Standard Library, kotlinx.coroutines, kotlinx.serialization
+   Copyright 2010-2026 JetBrains s.r.o. and Kotlin Programming Language contributors
+   Licensed under the Apache License, Version 2.0.
+
+3. Gradle Build Tool & Gradle Wrapper
+   Copyright Gradle Inc.
+   Licensed under the Apache License, Version 2.0.
+
+4. EBU OGraf Specification (v1.0 Interoperability Schema)
+   Open Graphics specification published by the European Broadcasting Union (EBU).
+
+================================================================================
+Non-Affiliation & Trademark Disclaimer / 非提携および商標に関する免責事項
+================================================================================
+
+[English]
+BookCut Studio is an independent, clean-room open-source non-linear video, audio,
+node-compositing, photo-developing, and color-grading application built natively in
+Kotlin and Jetpack Compose for Android Desktop / Googlebook devices.
+
+This project is NOT affiliated with, endorsed by, sponsored by, or derived from
+Blackmagic Design Pty. Ltd., Apple Inc., Adobe Inc., Avid Technology, Inc.,
+ARRI AG, Sony Group Corporation, RED.com, LLC, Eastman Kodak Company, or
+FUJIFILM Corporation.
+
+Any references to industry file interchange extensions (such as .fcpxml, .edl,
+.aaf, .otio, .cube, .mhl, .dpx, .exr, .srt, .vtt, .drp, .drt, .drb, .dra, .drfx,
+.ograf, .lottie), broadcast standards (ITU-R BT.709, BT.2020, BS.1770-4, SMPTE,
+ASC CDL, ACES), keyboard layout presets, or legacy scripting compatibility
+identifiers are provided strictly for user workflow and file format
+interoperability (nominative use). All third-party trademarks and product names
+are the property of their respective owners.
+
+[日本語]
+BookCut Studio は、Android デスクトップ／Googlebook 端末向けに Kotlin および
+Jetpack Compose で独自実装された独立系オープンソース動画編集・ノード合成・
+カラーグレーディング・整音（NLE）アプリケーションです。
+
+本プロジェクトは、Blackmagic Design Pty. Ltd.、Apple Inc.、Adobe Inc.、
+Avid Technology, Inc.、ARRI AG、ソニーグループ株式会社、RED.com, LLC、
+Eastman Kodak Company、富士フイルム株式会社をはじめとするいかなる第三者企業とも
+提携・承認・後援・派生関係にありません。
+
+ファイル互換拡張子（.fcpxml, .edl, .aaf, .otio, .cube, .mhl, .dpx, .exr, .srt,
+.vtt, .drp, .drt, .drb, .dra, .drfx, .ograf, .lottie 等）、放送・映像標準規格
+（ITU-R BT.709, BT.2020, BS.1770-4, SMPTE, ASC CDL, ACES 等）、キーボード配列
+互換プリセット、および既存自動化スクリプトとの相互運用インターフェースへの言及は、
+すべてファイル互換性・ワークフロー相互運用（記述的利用）のみを目的としています。
+各社の商標および製品名は、それぞれの所有者に帰属します。
