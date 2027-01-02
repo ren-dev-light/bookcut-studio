@@ -26,6 +26,14 @@ All source files across `core/`, `engine/`, and `ui/` are modularly organized by
 
 ---
 
+## Installation / インストール方法
+
+Pre-built APKs are published on [**GitHub Releases**](https://github.com/ren-dev-light/bookcut-studio/releases). Scroll to the **`Assets`** section at the bottom of the release notes, download `.apk` (`Android 10+`), and open it on your device to install — no build tools required.
+
+ビルド済みの APK は [**GitHub Releases**](https://github.com/ren-dev-light/bookcut-studio/releases) で配布しています。リリースページ下部の **`Assets`** 欄から `.apk` ファイル（`Android 10` 以降対応）をダウンロードして開くだけでインストールできます（開発ツールやビルド作業は不要です）。
+
+---
+
 ## Screenshots / 画面イメージ
 
 ### Multi-Track Edit & Layer Compositing Workspace / マルチトラック編集・レイヤー合成（Edit）
@@ -114,9 +122,11 @@ app/src/main/java/io/github/bookcut/studio/
 
 ---
 
-## Building & Testing / ビルドとテスト手順
+## Building from Source / ソースコードからのビルド手順
 
-### Prerequisites / 動作要件
+*(For developers building or modifying the source code locally / ソースコードを自分でビルド・改変する開発者向けの手順です)*
+
+### Prerequisites / ビルド要件
 - **JDK 17+**
 - **Android SDK (API 35)** (`compileSdk = 35`, `minSdk = 29`)
 
