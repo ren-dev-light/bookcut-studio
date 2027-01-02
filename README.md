@@ -1,8 +1,9 @@
 # BookCut Studio
 
-**Professional Non-Linear Video Editor (NLE), Color Grading, Node VFX & Audio Post-Production Suite for Android Desktop / Google Book OS**  
-**Android デスクトップ / Google Book OS 向け プロフェッショナル非破壊動画編集（NLE）・カラーグレーディング・ノードVFX・オーディオポストプロダクション統合スイート**
+**Desktop-Class Non-Linear Video Editor (NLE), Color Grading, Node VFX & Audio Post-Production Suite for Android Desktop / Googlebook (Beta)**  
+**Android デスクトップ / Googlebook 向け 本格非破壊動画編集（NLE）・カラーグレーディング・ノードVFX・オーディオポストプロダクション統合スイート（ベータ版）**
 
+[![Status](https://img.shields.io/badge/Status-Beta-orange.svg)](https://github.com/ren-dev-light/bookcut-studio/releases)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Android_Desktop_%2F_Google_Book_OS-3DDC84.svg)](#)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.0.21-7F52FF.svg)](#)
@@ -19,6 +20,9 @@
 All source files across `core/`, `engine/`, and `ui/` are modularly organized by feature (~500–1,600 lines per file) and documented in **both English and Japanese (`English` / `日本語`)** so contributors can easily navigate, extend, and maintain every subsystem.
 
 すべてのソースコード（`core/`・`engine/`・`ui/`）は機能単位（1ファイルあたり約500〜1,600行）でモジュール分割されており、人間が長期的にメンテナンスしやすいよう **日英両言語（`日本語` / `English`）** で丁寧な KDoc・実装コメントが付与されています。
+
+> **Beta Status / ベータ版について**: Current builds (`v1.0.0-beta.x`) are public beta previews undergoing real-device testing and refinement on Googlebook. Because the current beta APK uses a test certificate, upgrading to the upcoming signed `v1.0.0` stable release will require a one-time clean reinstall.  
+> 現在の公開ビルド（`v1.0.0-beta.x`）は Googlebook 実機での検証・調整を進めているベータ版です。現在のベータ版 APK はテスト署名となっているため、今後の正式署名版（`v1.0.0`）へ移行する際は一度アンインストールしてからの再インストールが必要になります。
 
 ---
 
